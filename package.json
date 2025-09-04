@@ -1,0 +1,17 @@
+{
+  "name": "discord-ozel-oda-bot",
+  "version": "1.0.0",
+  "description": "Discord özel oda oluşturma ve yönetme botu",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["discord", "bot", "private-rooms", "voice-channels"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.1"
+  }
+}
